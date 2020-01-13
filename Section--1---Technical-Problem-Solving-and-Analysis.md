@@ -17,3 +17,6 @@ There are several common order of magnitude functions that will frequently appea
 and their respective plots:
 
 ![](https://github.com/paulghaddad/dotfiles/blob/master/images/algos/big-o-plot.png)
+
+## An Anagram Detection Example
+
