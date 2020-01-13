@@ -20,3 +20,6 @@ and their respective plots:
 
 ## An Anagram Detection Example
 
+## Performance of Python Types
+
+[Python wiki on type performance](https://wiki.python.org/moin/TimeComplexity)
