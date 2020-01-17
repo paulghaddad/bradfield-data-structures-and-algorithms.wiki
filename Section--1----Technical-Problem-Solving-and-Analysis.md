@@ -23,3 +23,13 @@ and their respective plots:
 ## Performance of Python Types
 
 [Python wiki on type performance](https://wiki.python.org/moin/TimeComplexity)
+
+# Notes from ADM Chapter 1 - Introduction to Algorithms
+
+* There is a fundamental difference between algorithms, which always produce a correct result, and heuristics, which may usually do a good job without providing any guarantee.
+
+* Reasonable-looking algorithms can easily be incorrect. Algorithm correctness is a property that must be carefully demonstrated. Look for counterexamples that break pretender algorithms throughout your design.
+
+* The heart of any algorithm is an idea that can be expressed in English, pseudocode or real code. If your idea is not clearly revealed when you express an algorithm, then you are using too low-level a notation to describe it.
+
+* An important and honorable technique in algorithm design is to narrow the set of allowable instances (inputs) until there is a correct and efficient algorithm. For example, we can restrict a graph problem from general graphs down to trees, or a geometric problem from two-dimensions down to one.
