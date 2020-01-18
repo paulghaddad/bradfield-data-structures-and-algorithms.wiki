@@ -33,3 +33,16 @@ and their respective plots:
 * The heart of any algorithm is an idea that can be expressed in English, pseudocode or real code. If your idea is not clearly revealed when you express an algorithm, then you are using too low-level a notation to describe it.
 
 * An important and honorable technique in algorithm design is to narrow the set of allowable instances (inputs) until there is a correct and efficient algorithm. For example, we can restrict a graph problem from general graphs down to trees, or a geometric problem from two-dimensions down to one.
+
+* Searching for counterexamples is the best way to disprove the correctness of a heuristic.
+
+Modeling the problem: when solving a problem, try to model it abstractly so you can match it against common structures:
+* Permutations
+* Subsets
+* Trees
+* Graphs
+* Points
+* Polygons
+* Strings
+
+* Modeling the application in terms of well-defined structures and algorithms is the most important single step towards a solution.
