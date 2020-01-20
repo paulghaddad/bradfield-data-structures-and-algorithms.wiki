@@ -46,3 +46,14 @@ Modeling the problem: when solving a problem, try to model it abstractly so you 
 * Strings
 
 * Modeling the application in terms of well-defined structures and algorithms is the most important single step towards a solution.
+
+# Notes from ADM Chapter 2 - Algorithm Analysis
+
+We need to compare the efficiency of algorithms without implementing them. The most important tools are:
+
+1. the RAM model of computation
+2. the asymptotic analysis of worst-case complexity
+
+* Algorithms can be understood and studied in a language and machine independent manner.
+* The Big Oh notation and worst-case analysis are tools that greatly simplify our ability to compare the efficiency of algorithms.
+* Although esoteric functions arise in advanced algorithm analysis, a small variety of time complexities suffice and account for most algorithms that are widely used in practice.
