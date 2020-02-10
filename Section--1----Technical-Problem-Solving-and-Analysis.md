@@ -57,3 +57,5 @@ We need to compare the efficiency of algorithms without implementing them. The m
 * Algorithms can be understood and studied in a language and machine independent manner.
 * The Big Oh notation and worst-case analysis are tools that greatly simplify our ability to compare the efficiency of algorithms.
 * Although esoteric functions arise in advanced algorithm analysis, a small variety of time complexities suffice and account for most algorithms that are widely used in practice.
+
+* A logarithm is simply an inverse exponential function.
