@@ -58,4 +58,14 @@ We need to compare the efficiency of algorithms without implementing them. The m
 * The Big Oh notation and worst-case analysis are tools that greatly simplify our ability to compare the efficiency of algorithms.
 * Although esoteric functions arise in advanced algorithm analysis, a small variety of time complexities suffice and account for most algorithms that are widely used in practice.
 
-* A logarithm is simply an inverse exponential function.
+* A logarithm is simply an inverse exponential function. They reflect how many times we can double something until we get to `n`, or halve something until we get to `1`. For example:
+
+```
+How many times does it take to double 1 to get to 8?
+
+1 => 2 => 4 => 8 (3 times)
+
+How many times do we have to halve 8 to get to 1?
+
+8 => 4 => 2 => 1 (3 times)
+```
