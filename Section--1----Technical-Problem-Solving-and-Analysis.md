@@ -63,9 +63,11 @@ We need to compare the efficiency of algorithms without implementing them. The m
 ```
 How many times does it take to double 1 to get to 8?
 
-1 => 2 => 4 => 8 (3 times)
+1 => 2 => 4 => 8 (3 times) This is log base2 8
 
 How many times do we have to halve 8 to get to 1?
 
-8 => 4 => 2 => 1 (3 times)
+8 => 4 => 2 => 1 (3 times) This is log base2 8
+
+The same applies to tripling (log base 3), etc.
 ```
